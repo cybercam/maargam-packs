@@ -44,7 +44,7 @@ Each version's own copyright page, as shipped in its archive, is in `licenses/`.
 | `packs-3/tel-bsi-ot-1.sqlite` | Telugu Bible, Old Version, Old Testament | Telugu | © The Bible Society of India. Used by permission |
 
 Built from the owner's digital copy (`cybercam/bibles_json`, `bible_telugu.json`). 140 stray
-typing marks were removed; the words are unchanged. The copy lacks Exodus 7:25. This text is
+typing marks were removed (five stood between two words and became a space); the words are unchanged. The copy lacks Exodus 7:25. This text is
 **not** openly licensed: the permission is for the Maargam app, so ask the Bible Society of
 India before using it anywhere else.
 
