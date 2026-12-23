@@ -36,9 +36,21 @@ original is available free at biblica.com and open.bible.
 
 Each version's own copyright page, as shipped in its archive, is in `licenses/`.
 
-Only versions whose licence allows free redistribution are published here. Copyrighted
-versions (for example NKJV, BSI Telugu) are not, unless their rights holders grant written
-permission.
+## `packs-3/` — Telugu Bible, Old Version (BSI)
+
+| File | Version | Language | Licence |
+|---|---|---|---|
+| `packs-3/tel-bsi-1.sqlite` | Telugu Bible, Old Version, New Testament | Telugu | © The Bible Society of India. Used by permission |
+| `packs-3/tel-bsi-ot-1.sqlite` | Telugu Bible, Old Version, Old Testament | Telugu | © The Bible Society of India. Used by permission |
+
+Built from the owner's digital copy (`cybercam/bibles_json`, `bible_telugu.json`). 140 stray
+typing marks were removed (five stood between two words and became a space); the words are unchanged. The copy lacks Exodus 7:25. This text is
+**not** openly licensed: the permission is for the Maargam app, so ask the Bible Society of
+India before using it anywhere else.
+
+Apart from `packs-3/`, only versions whose licence allows free redistribution are published
+here. Other copyrighted versions (for example the NKJV) are not, unless their rights holders
+grant permission.
 
 Files are never replaced: a new edition gets a new folder (`packs-2/`), so a hash in an
 installed app always refers to the same bytes.
