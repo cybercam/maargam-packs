@@ -48,7 +48,20 @@ typing marks were removed (five stood between two words and became a space); the
 **not** openly licensed: the permission is for the Maargam app, so ask the Bible Society of
 India before using it anywhere else.
 
-Apart from `packs-3/`, only versions whose licence allows free redistribution are published
+## `packs-5/` — Telugu Bible, Old Version (BSI), corrected
+
+| File | Version | Language | Licence |
+|---|---|---|---|
+| `packs-5/tel-bsi-r3-1.sqlite` | Telugu Bible, Old Version, New Testament | Telugu | © The Bible Society of India. Used by permission |
+| `packs-5/tel-bsi-ot-r3-1.sqlite` | Telugu Bible, Old Version, Old Testament | Telugu | © The Bible Society of India. Used by permission |
+
+The `packs-3/` text with faults of the digital copy put right: 4,460 spaces that cut a word in
+two were removed, a misprinted letter was corrected in 172 places, and three names were
+respelled in 9 verses of Numbers. Nothing else differs. A stand-in until the Bible Society of
+India sends a clean file. The same permission and limits apply. `packs-3/` stays for apps that
+already point to it.
+
+Apart from `packs-3/` and `packs-5/`, only versions whose licence allows free redistribution are published
 here. Other copyrighted versions (for example the NKJV) are not, unless their rights holders
 grant permission.
 
